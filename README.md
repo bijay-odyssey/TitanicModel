@@ -122,4 +122,5 @@ Exact metrics can be added or expanded depending on competition context.
 ---
 
 Feel free to explore the notebooks, review the pipeline, or build upon this project.
-```
+
+---
